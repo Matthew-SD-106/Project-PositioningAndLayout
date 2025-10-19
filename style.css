@@ -1,0 +1,168 @@
+p {
+    color:black;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 12;
+    margin-bottom: 2px;
+    padding-bottom: 5px;
+}
+
+h1{
+    color:black;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 36;
+}
+
+h3{
+    color:rgb(88, 88, 88);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 24;
+}
+
+h2{
+    color:navy;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 30;
+    text-transform: uppercase;
+    text-align: center;
+    text-decoration: underline;
+    font-weight: bold;
+    border-radius: 20px 5px;
+}
+
+li {
+    color:black;
+    font-family:'Times New Roman', Times, serif;
+    font-size:12;
+    text-align: left;
+    padding-bottom: auto;
+
+}
+
+a {
+    color: darkblue;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 12;
+}
+
+ul {
+    color:darkred;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 18;
+    text-align: left;
+    margin: 0 auto;
+    padding-bottom: auto;
+}
+
+a:hover{
+    color:tomato;
+}
+
+img{
+    margin: auto 5px;
+    border: auto;
+    border-color: black;
+    border-style: solid;
+    
+}
+
+#aboutMe{
+    padding: 5px auto; 
+    margin-bottom: 5px;
+    
+}
+
+#aboutMe h3{
+    color: maroon;
+    text-align: center;
+    text-decoration: underline;
+    margin: 5px 10px;
+    border-color: black;
+}
+
+#autism{
+    margin: 0 auto;
+    padding: 30px 0;
+    margin-bottom: 5px;
+    
+
+}
+
+#autism h3{
+    color: navy;
+    text-align: center;
+    text-decoration: underline;
+    margin: 5px 10px;
+}
+
+#aboutMe p{
+    margin: 0 auto;
+    text-align: center;
+    
+}
+
+#autism p{
+    margin: 0 auto;
+    text-align: center;
+}
+
+footer{
+    background-color: lightgray;
+    bottom: auto;
+}
+
+header{
+    background-color:hsl(35, 100%, 84%);
+    margin: 50px auto;
+    left: auto;
+    right: auto;
+}
+
+.backgroundA{
+    background-color: rgb(209, 234, 242);
+    left:auto;
+    right:auto;
+    margin-bottom: 5px;
+    padding-bottom: 5px;
+}
+.backgroundB{
+    background-color: rgb(209, 234, 242);
+    left:auto;
+    right:auto;
+    margin-bottom: 5px;
+    padding-bottom: 5px;
+}
+.backgroundC{
+    background-color: rgb(209, 234, 242);
+    left:auto;
+    right:auto;
+    margin-bottom: 5px;
+    padding-bottom: 5px;
+}
+.backgroundD{
+    background-color: rgb(209, 234, 242);
+    left:auto;
+    right:auto;
+    margin-bottom: 5px;
+    padding-bottom: 5px;
+}
+.backgroundE{
+    background-color: rgb(182, 236, 182);
+    left:auto;
+    right:auto;
+    margin-bottom: 5px;
+    padding-bottom: 5px;
+}
+.backgroundF{
+    background-color: rgb(182, 236, 182);
+    left:auto;
+    right:auto;
+    margin-bottom: 5px;
+    padding-bottom: 5px;
+}
+.backgroundG{
+    background-color: rgb(182, 236, 182);
+    left:auto;
+    right:auto;
+    margin-bottom: 5px;
+    padding-bottom: 5px;
+}
